@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ABHINAV - My Creative World</title>
+
+    <style>
+        body {
+            background: linear-gradient(to right, #141e30, #243b55);
+            color: white;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            color: gold;
+            font-size: 45px;
+        }
+
+        marquee {
+            color: cyan;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .box {
+            background: #ffffff20;
+            margin: 15px;
+            padding: 15px;
+            border-radius: 15px;
+        }
+
+        h2 {
+            color: orange;
+        }
+
+        button {
+            background: gold;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 20px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <marquee scrollamount="7">
+        WELCOME TO ABHINAV'S CREATIVE WORLD!
+    </marquee>
+
+    <h1>ABHINAV</h1>
+
+    <h2>THE BOY WITH MULTIPLE TALENTS</h2>
+
+    <div class="box">
+        <h2>ABOUT ME</h2>
+        <p>
+            Hello! I am Abhinav.
+            I am a creative learner who loves
+            technology, art and music.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>MY ABILITIES</h2>
+
+        <h3>🎨 1. CANVAS DRAWING</h3>
+        <p>I express my imagination through beautiful canvas artwork.</p>
+
+        <h3>🎹 2. PIANO</h3>
+        <p>I love creating beautiful melodies with piano.</p>
+
+        <h3>💻 3. HTML CODING</h3>
+        <p>I enjoy creating websites using HTML and CSS.</p>
+
+        <h3>🎬 4. VIDEO EDITING</h3>
+        <p>I can edit videos and make creative content.</p>
+
+        <h3>✍️ 5. WRITING</h3>
+        <p>I enjoy expressing my thoughts through writing.</p>
+    </div>
+
+    <marquee direction="right" scrollamount="5">
+        DREAM BIG • LEARN MORE • CREATE MORE • NEVER GIVE UP
+    </marquee>
+
+    <h2>MY MOTTO</h2>
+
+    <p>
+        "AGE IS JUST A NUMBER,
+        CREATIVITY HAS NO LIMIT!"
+    </p>
+
+    <button onclick="alert('Thanks for visiting my website!')">
+        CLICK ME
+    </button>
+
+    <br><br>
+
+    <footer>
+        © 2026 ABHINAV | MY CREATIVE WORLD
+    </footer>
+
+</body>
+</html>
